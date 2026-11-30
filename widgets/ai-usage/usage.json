@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:49:23+08:00",
+  "updated_at": "2026-11-30T09:59:40+08:00",
   "services": [
     {
       "id": "muse",
@@ -18,15 +18,6 @@
       "reset_at": "2026-12-05T14:33:05+08:00",
       "window": "每周",
       "reset_credits": 4,
-      "status": "ok"
-    },
-    {
-      "id": "grok",
-      "name": "Grok",
-      "used_pct": 99,
-      "remaining_pct": 1,
-      "reset_at": "2026-12-01T12:07:42+08:00",
-      "window": "每周",
       "status": "ok"
     }
   ]
