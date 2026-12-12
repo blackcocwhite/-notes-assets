@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:49:17+08:00",
+  "updated_at": "2026-12-13T07:19:15+08:00",
   "services": [
     {
       "id": "muse",
@@ -17,7 +17,7 @@
       "remaining_pct": 97,
       "reset_at": "2027-01-06T09:14:17+08:00",
       "window": "720小时",
-      "reset_credits": 2,
+      "reset_credits": 1,
       "status": "ok"
     }
   ]
