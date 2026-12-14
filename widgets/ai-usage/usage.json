@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T11:49:17+08:00",
+  "updated_at": "2026-12-14T17:41:31+08:00",
   "services": [
     {
       "id": "muse",
@@ -13,9 +13,9 @@
     {
       "id": "codex",
       "name": "Codex",
-      "used_pct": 8,
-      "remaining_pct": 92,
-      "reset_at": "2026-12-14T15:00:39+08:00",
+      "used_pct": 3,
+      "remaining_pct": 97,
+      "reset_at": "2026-12-14T21:00:51+08:00",
       "window": "5小时",
       "reset_credits": 1,
       "status": "ok"
