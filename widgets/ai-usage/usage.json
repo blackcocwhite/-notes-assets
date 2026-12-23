@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T08:19:16+08:00",
+  "updated_at": "2026-12-23T08:49:16+08:00",
   "services": [
     {
       "id": "muse",
       "name": "Muse",
-      "used_pct": 96,
-      "remaining_pct": 4,
+      "used_pct": 97,
+      "remaining_pct": 3,
       "reset_at": "2026-12-24T01:19:00+08:00",
       "window": "每周",
       "status": "ok"
@@ -13,9 +13,9 @@
     {
       "id": "codex",
       "name": "Codex",
-      "used_pct": 0,
-      "remaining_pct": 100,
-      "reset_at": "2026-12-23T13:19:16+08:00",
+      "used_pct": 17,
+      "remaining_pct": 83,
+      "reset_at": "2026-12-23T13:36:12+08:00",
       "window": "5小时",
       "reset_credits": 1,
       "status": "ok"
