@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26T11:19:16+08:00",
+  "updated_at": "2026-12-26T11:49:16+08:00",
   "services": [
     {
       "id": "muse",
       "name": "Muse",
-      "used_pct": 9,
-      "remaining_pct": 91,
+      "used_pct": 22,
+      "remaining_pct": 78,
       "reset_at": "2026-12-31T01:19:00+08:00",
       "window": "每周",
       "status": "ok"
