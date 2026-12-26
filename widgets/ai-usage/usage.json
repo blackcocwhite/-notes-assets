@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:49:20+08:00",
+  "updated_at": "2026-12-27T03:19:20+08:00",
   "services": [
     {
       "id": "muse",
@@ -15,7 +15,7 @@
       "name": "Codex",
       "used_pct": 100,
       "remaining_pct": 0,
-      "reset_at": "2026-12-27T02:52:32+08:00",
+      "reset_at": "2026-12-27T07:53:43+08:00",
       "window": "5小时",
       "reset_credits": 0,
       "status": "ok"
